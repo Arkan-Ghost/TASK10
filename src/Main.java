@@ -19,6 +19,9 @@ public class Main {
         System.out.println("2. User 0 - Mode 'full':");
         manager.displayUser(0, "full");
 
+        System.out.println("\n3. User 2 - Mode 'emails':");
+        manager.displayUser(2, "emails");
+
         System.out.println("\n\n=== ITEM MANAGEMENT ===");
         Item item1 = new Item("ITM001", "Laptop", "Gaming Laptop", 999.99, 10, "Electronics");
         Item item2 = new Item("ITM002", "Mouse", "Wireless Mouse", 25.50, 50, "Electronics");
