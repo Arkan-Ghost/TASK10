@@ -31,5 +31,8 @@ public class Main {
 
         System.out.println("\n4. Remaining items - Mode 'basic':");
         itemManager.displayItems("basic");
+
+        System.out.println("\n5. All items - Mode 'price':");
+        itemManager.displayItems("price");
     }
 }
