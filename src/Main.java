@@ -34,5 +34,8 @@ public class Main {
 
         System.out.println("\n5. All items - Mode 'price':");
         itemManager.displayItems("price");
+
+        System.out.println("\n6. All items - Mode 'category':");
+        itemManager.displayItems("category");
     }
 }
