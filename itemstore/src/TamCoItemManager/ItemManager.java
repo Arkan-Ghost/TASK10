@@ -14,6 +14,19 @@ public class ItemManager {
         }
     }
 
+    public boolean removeItem(String itemId) {
+        Item itemToRemove = findItemById(itemId);
+        if (itemToRemove != null) {
+            items.remove(itemToRemove);
+            System.out.println("Item removed successfully: " + itemId);
+            return true;
+        } else {
+            System.out.println("Item not found with ID: " + itemId);
+            return false;
+        }
+    }
+
+
     public Item getItem(int index) {
         if (index >= 0 && index < items.size()) {
             return items.get(index);}
@@ -60,5 +73,14 @@ public class ItemManager {
                 System.out.println("Unrecognized display mode: " + mode);
                 break;
         }
+    }
+
+    public Item findItemById(String itemId) {
+        for (Item item : items) {
+            if (item.getItemId().equals(itemId)) {
+                return item;
+            }
+        }
+        return null;
     }
 }
