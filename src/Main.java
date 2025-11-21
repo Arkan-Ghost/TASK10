@@ -16,6 +16,9 @@ public class Main {
         System.out.println("\n1. All users - Mode 'all':");
         manager.displayUsers("all");
 
+        System.out.println("\n5. All users - Mode 'names':");
+        manager.displayUsers("names");
+
         System.out.println("\n6. All users - Mode 'emails':");
         manager.displayUsers("email");
 
