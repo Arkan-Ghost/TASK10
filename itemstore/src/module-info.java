@@ -1,0 +1,3 @@
+module itemstore {
+    exports TamCoItemManager;
+}

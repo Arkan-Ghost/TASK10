@@ -1,0 +1,3 @@
+module userdata {
+    exports TamCoUserManager;
+}

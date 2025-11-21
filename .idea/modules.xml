@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/TASK10.iml" filepath="$PROJECT_DIR$/TASK10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/itemstore/itemstore.iml" filepath="$PROJECT_DIR$/itemstore/itemstore.iml" />
+      <module fileurl="file://$PROJECT_DIR$/userdata/userdata.iml" filepath="$PROJECT_DIR$/userdata/userdata.iml" />
+    </modules>
+  </component>
+</project>
