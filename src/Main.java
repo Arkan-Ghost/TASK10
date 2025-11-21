@@ -31,5 +31,8 @@ public class Main {
 
         System.out.println("\n4. Remaining items - Mode 'basic':");
         itemManager.displayItems("basic");
+
+        System.out.println("\n12. Removing item ITM001:");
+        itemManager.removeItem("ITM001");
     }
 }
